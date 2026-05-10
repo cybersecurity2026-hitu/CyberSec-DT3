@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEHL Lab</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="centerPage">
+  <div class="authCard">
+    <h2>VEHL</h2>
+    <input placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button onclick="login()">ACCESS</button>
+
+    <p>Don't have an account?
+      <span onclick="showSignup()">Sign up</span>
+    </p>
+  </div>
+</div>
+
+<!-- SIGNUP -->
+<div id="signupPage" class="centerPage hidden">
+  <div class="authCard">
+    <h2>JOIN THE LAB</h2>
+    <input placeholder="Username">
+    <input placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button onclick="goDashboard()">Create Account</button>
+
+    <p>Already have account?
+      <span onclick="showLogin()">Login</span>
+    </p>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div id="app" class="hidden">
+
+<div class="sidebar">
+  <h2>VEHL</h2>
+  <a onclick="showPage('dashboard')">Dashboard</a>
+  <a onclick="showPage('levels')">Levels</a>
+  <a onclick="showPage('challenges')">Challenges</a>
+</div>
+
+<div class="main">
+
+<!-- DASHBOARD -->
+<div id="dashboard">
+  <h2>Hello, Hager 👋</h2>
+
+  <div class="grid">
+    <div class="card glow">Points<br><h1>15250</h1></div>
+    <div class="card glow">Level<br><h1>PRO</h1></div>
+    <div class="card glow">Completed<br><h1>112/150</h1></div>
+  </div>
+</div>
+
+<!-- LEVELS -->
+<div id="levels" class="hidden grid">
+  <div class="card level">BEGINNER</div>
+  <div class="card level">INTERMEDIATE</div>
+  <div class="card level">ADVANCED</div>
+</div>
+
+<!-- CHALLENGES -->
+<div id="challenges" class="hidden">
+  <div class="card challenge">
+    <span>XSS Attack</span>
+    <button>START</button>
+  </div>
+
+  <div class="card challenge">
+    <span>SQL Injection</span>
+    <button>START</button>
+  </div>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
